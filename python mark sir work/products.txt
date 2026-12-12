@@ -1,0 +1,9 @@
+product_id|name|quantity|price
+P101|Notebook|18|45.00
+P102|Pen Pack|3|30.00
+P103|Water Bottle|7|120.00
+P104|Pencil Box|4|85.00
+P105|School Bag|12|650.00
+P106|Eraser|25|10.00
+P107|Geometry Box|2|150.00
+P108|Marker Set|9|95.00
